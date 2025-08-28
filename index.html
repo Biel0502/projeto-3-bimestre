@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel Adão Silva | Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra de Acessibilidade -->
+  <div class="acessibilidade">
+    <button onclick="aumentarFonte()">A+</button>
+    <button onclick="diminuirFonte()">A-</button>
+    <button onclick="toggleContraste()">Contraste</button>
+  </div>
+
+  <header class="fade-in">
+    <div class="container header-content">
+      <img src="img/perfil.jpg" alt="Gabriel Adão Silva" class="profile-img" />
+      <div>
+        <h1>Gabriel Adão Silva</h1>
+        <p>Estudante | Futuro profissional das Ciências Forenses</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="sobre fade-in">
+    <div class="container">
+      <h2>Sobre Mim</h2>
+      <p>Sou Gabriel, tenho 17 anos e moro em Ribeirão Pires (SP). Atualmente estou cursando o 3º ano do Ensino Médio e sou ex-aluno olímpico de Matemática, tendo representado minha escola em 2024 em competições da área. Tenho facilidade com lógica, raciocínio rápido e análise de situações, características que me inspiraram a seguir carreira nas Ciências Forenses.</p>
+      <p>Além disso, já atuei como atendente de telemarketing e assistente administrativo, experiências que me ensinaram sobre disciplina, trabalho em equipe e atendimento ao público. Gosto de resolver problemas e sou movido pela curiosidade e busca por respostas claras e objetivas.</p>
+    </div>
+  </section>
+
+  <section class="certificado fade-in">
+    <div class="container">
+      <h2>Certificações</h2>
+      <p>Abaixo estão dois dos certificados que obtive durante minha trajetória:</p>
+      <div class="certificados-grid">
+        <img src="img/img certificado.jpg" alt="Certificado 1" class="certificado-img" />
+        <img src="img/certificado2.jpg" alt="Certificado 2" class="certificado-img" />
+      </div>
+    </div>
+  </section>
+
+  <section class="experiencia fade-in">
+    <div class="container">
+      <h2>Experiência Profissional</h2>
+      <ul>
+        <li><strong>Assistente Administrativo</strong> (2024)<br>Organização de documentos, apoio nas rotinas administrativas e conhecimento básico em recursos humanos.</li>
+        <li><strong>Atendente de Telemarketing</strong> (2023)<br>Contato com o público, resolução de dúvidas e registro de informações com atenção e clareza.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="habilidades fade-in">
+    <div class="container">
+      <h2>Habilidades</h2>
+      <ul class="grid">
+        <li>Raciocínio lógico</li>
+        <li>Comunicação clara</li>
+        <li>Investigação e análise</li>
+        <li>Organização</li>
+        <li>Iniciativa</li>
+        <li>Informática básica</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="objetivos fade-in">
+    <div class="container">
+      <h2>Objetivos Profissionais</h2>
+      <p>Meu principal objetivo é ingressar na faculdade de Ciências Forenses e atuar em áreas ligadas à justiça e à investigação técnica. Tenho grande interesse por temas como análise de vestígios, reconstrução de fatos e ciência aplicada à resolução de crimes. Ao mesmo tempo, desejo continuar ampliando meu conhecimento em outras áreas ligadas à lógica, tecnologia e comportamento humano.</p>
+    </div>
+  </section>
+
+  <section class="contato fade-in">
+    <div class="container">
+      <h2>Contato</h2>
+      <ul>
+        <li><strong>Email:</strong> adaogabriel842@gmail.com</li>
+        <li><strong>Telefone:</strong> (11) 99881-8808</li>
+        <li><strong>Localização:</strong> Ribeirão Pires – SP</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="fade-in">
+    <div class="container footer-content">
+      <p>© 2025 Gabriel Adão Silva</p>
+      <div class="social">
+        <a href="https://www.instagram.com/silvaaa_bielfxp?igsh=dmloN3I3bjY0Mnlm" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/in/gabriel-ad%C3%A3o-8840a4297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts da Acessibilidade -->
+  <script>
+    let tamanhoFonte = 100; // porcentagem inicial
+
+    function aumentarFonte() {
+      tamanhoFonte += 10;
+      document.body.style.fontSize = tamanhoFonte + "%";
+    }
+
+    function diminuirFonte() {
+      if (tamanhoFonte > 60) {
+        tamanhoFonte -= 10;
+        document.body.style.fontSize = tamanhoFonte + "%";
+      }
+    }
+
+    function toggleContraste() {
+      document.body.classList.toggle("contraste");
+    }
+  </script>
+</body>
+</html>
